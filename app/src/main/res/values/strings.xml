@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SellerXAI</string>
+    <string name="welcome_message">Welcome to SellerXAI</string>
+    <string name="app_description">This is an Android app built with the latest technologies</string>
+    <string name="features_title">Features</string>
+    <string name="profile_title">Profile</string>
+    <string name="settings_title">Settings</string>
+    <string name="notifications_title">Notification Settings</string>
+    <string name="privacy_title">Privacy Settings</string>
+    <string name="help_title">Help &amp; Support</string>
+    <string name="about_title">About the App</string>
+</resources>
